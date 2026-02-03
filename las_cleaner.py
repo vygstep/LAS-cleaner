@@ -248,7 +248,7 @@ def main() -> int:
     ap.add_argument("path", nargs="?", default="input", help="LAS file or directory (default: input)")
     ap.add_argument("--recursive", action="store_true", help="Search subfolders")
     ap.add_argument("--out", default="output", help="Output directory (default: output)")
-    ap.add_argument("--map", default="output/non_numeric_to_code.json", help="JSON mapping file")
+    ap.add_argument("--map", default="mapping/non_numeric_to_code.json", help="JSON mapping file")
     args = ap.parse_args()
 
     path = Path(args.path)
@@ -299,3 +299,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
